@@ -1,1 +1,1 @@
-worker: python discordgiiftbot.py
+worker: python Discordgiiftbot.py
